@@ -26,19 +26,6 @@
    "url": "https://www.arpej.fr/fr/residence/val-pompadour-residence-etudiante-valenton/",
    "warning": null
   },
-  "arpej:48823": {
-   "address": "30, rue des Fillettes 93300 Aubervilliers",
-   "count": 1,
-   "details": "1 chambre(s) dispo",
-   "kind": "1 chambre(s) dispo",
-   "price": "dès 442 €",
-   "region": "ARPEJ Aubervilliers",
-   "residence": "Résidence Alpha",
-   "source": "ARPEJ",
-   "title": "Résidence Alpha",
-   "url": "https://www.arpej.fr/fr/residence/alpha-residence-etudiante-aubervilliers/",
-   "warning": null
-  },
   "arpej:48920": {
    "address": "9, place Jean Jaurès 93100 Montreuil",
    "count": 1,
@@ -53,5 +40,5 @@
    "warning": null
   }
  },
- "updated": "2026-11-30 09:45:53"
+ "updated": "2026-11-30 09:50:44"
 }
