@@ -25,7 +25,20 @@
    "title": "Résidence Frida Kahlo",
    "url": "https://www.arpej.fr/fr/residence/frida-kahlo-residence-etudiante-montreuil/",
    "warning": null
+  },
+  "arpej:57480": {
+   "address": "1 Allée d'Andrézieux  75018 Paris",
+   "count": 1,
+   "details": "1 chambre(s) dispo",
+   "kind": "1 chambre(s) dispo",
+   "price": "dès 411 €",
+   "region": "ARPEJ Paris",
+   "residence": "Résidence Danielle Casanova",
+   "source": "ARPEJ",
+   "title": "Résidence Danielle Casanova",
+   "url": "https://www.arpej.fr/fr/residence/residence-etudiante-paris-poissonnier/",
+   "warning": null
   }
  },
- "updated": "2026-11-30 17:01:18"
+ "updated": "2026-11-30 17:10:52"
 }
