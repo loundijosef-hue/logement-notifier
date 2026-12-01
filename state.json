@@ -117,6 +117,19 @@
    "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2439",
    "year": "2026/2027"
   },
+  "crous:2468": {
+   "address": "23 avenue de la Convention 93000 BOBIGNY",
+   "count": 1,
+   "details": "35 m², seul",
+   "kind": "T2 Couple · 35 m², seul",
+   "price": "780–792 €",
+   "region": "Crous Créteil",
+   "residence": "Campus",
+   "source": "Crous",
+   "title": "T2 Couple — Campus",
+   "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2468",
+   "year": "2026/2027"
+  },
   "crous:2612": {
    "address": "38/42 rue du Chemin St Leger 93240 Stains",
    "count": 1,
@@ -157,5 +170,5 @@
    "year": "2026/2027"
   }
  },
- "updated": "2026-12-01 16:50:46"
+ "updated": "2026-12-01 17:01:19"
 }
