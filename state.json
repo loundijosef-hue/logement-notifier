@@ -65,19 +65,6 @@
    "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1046",
    "year": "2026/2027"
   },
-  "crous:2593": {
-   "address": "4D Boulevard de la Gare 94470 Boissy Saint Leger",
-   "count": 1,
-   "details": "17 m², seul",
-   "kind": "Studio A · 17 m², seul",
-   "price": "347 €",
-   "region": "Crous Créteil",
-   "residence": "Boissy Saint Leger",
-   "source": "Crous",
-   "title": "Studio A — Boissy Saint Leger",
-   "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2593",
-   "year": "2026/2027"
-  },
   "crous:2612": {
    "address": "38/42 rue du Chemin St Leger 93240 Stains",
    "count": 1,
@@ -90,20 +77,7 @@
    "title": "T3 — Stains",
    "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2612",
    "year": "2026/2027"
-  },
-  "crous:786": {
-   "address": "41 rue Guynemer 93200 Saint Denis",
-   "count": 1,
-   "details": "17 m², colocation",
-   "kind": "T3 · 17 m², colocation",
-   "price": "427 €",
-   "region": "Crous Créteil",
-   "residence": "Saint Denis - Guynemer",
-   "source": "Crous",
-   "title": "T3 — Saint Denis - Guynemer",
-   "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/786",
-   "year": "2026/2027"
   }
  },
- "updated": "2026-12-01 22:40:43"
+ "updated": "2026-12-01 22:50:42"
 }
