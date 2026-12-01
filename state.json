@@ -78,6 +78,19 @@
    "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2612",
    "year": "2026/2027"
   },
+  "crous:3119": {
+   "address": "132 avenue de la Division Leclerc 93430 VILLETANEUSE",
+   "count": 1,
+   "details": "18 m², seul",
+   "kind": "Studio · 18 m², seul",
+   "price": "491 €",
+   "region": "Crous Créteil",
+   "residence": "Villetaneuse - Gisèle Halimi",
+   "source": "Crous",
+   "title": "Studio — Villetaneuse - Gisèle Halimi",
+   "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3119",
+   "year": "2026/2027"
+  },
   "crous:786": {
    "address": "41 rue Guynemer 93200 Saint Denis",
    "count": 1,
@@ -92,5 +105,5 @@
    "year": "2026/2027"
   }
  },
- "updated": "2026-12-01 20:40:44"
+ "updated": "2026-12-01 20:50:43"
 }
