@@ -78,19 +78,6 @@
    "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1046",
    "year": "2026/2027"
   },
-  "crous:1229": {
-   "address": "2 rue Yélimané 93100 MONTREUIL",
-   "count": 1,
-   "details": "17 m², seul",
-   "kind": "Studio · 17 m², seul",
-   "price": "462 €",
-   "region": "Crous Créteil",
-   "residence": "Montreuil",
-   "source": "Crous",
-   "title": "Studio — Montreuil",
-   "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1229",
-   "year": "2026/2027"
-  },
   "crous:1418": {
    "address": "12 rue Eugene Pottier 93200 Saint-Denis",
    "count": 1,
@@ -104,17 +91,17 @@
    "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1418",
    "year": "2026/2027"
   },
-  "crous:1465": {
-   "address": "41 rue Guynemer 93200 Saint Denis",
+  "crous:1564": {
+   "address": "38/42 rue du Chemin St Leger 93240 Stains",
    "count": 1,
-   "details": "18 m², seul",
-   "kind": "Studio · 18 m², seul",
-   "price": "406 €",
+   "details": "16 m², seul",
+   "kind": "T1 · 16 m², seul",
+   "price": "400 €",
    "region": "Crous Créteil",
-   "residence": "Saint Denis - Guynemer",
+   "residence": "Stains",
    "source": "Crous",
-   "title": "Studio — Saint Denis - Guynemer",
-   "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1465",
+   "title": "T1 — Stains",
+   "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1564",
    "year": "2026/2027"
   },
   "crous:2402": {
@@ -169,6 +156,32 @@
    "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2468",
    "year": "2026/2027"
   },
+  "crous:2612": {
+   "address": "38/42 rue du Chemin St Leger 93240 Stains",
+   "count": 1,
+   "details": "25 m², colocation",
+   "kind": "T3 · 25 m², colocation",
+   "price": "411 €",
+   "region": "Crous Créteil",
+   "residence": "Stains",
+   "source": "Crous",
+   "title": "T3 — Stains",
+   "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2612",
+   "year": "2026/2027"
+  },
+  "crous:3119": {
+   "address": "132 avenue de la Division Leclerc 93430 VILLETANEUSE",
+   "count": 1,
+   "details": "18 m², seul",
+   "kind": "Studio · 18 m², seul",
+   "price": "491 €",
+   "region": "Crous Créteil",
+   "residence": "Villetaneuse - Gisèle Halimi",
+   "source": "Crous",
+   "title": "Studio — Villetaneuse - Gisèle Halimi",
+   "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/3119",
+   "year": "2026/2027"
+  },
   "crous:647": {
    "address": "6, Avenue de la Republique 93800 EPINAY SUR SEINE",
    "count": 1,
@@ -208,19 +221,6 @@
    "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/786",
    "year": "2026/2027"
   },
-  "crous:802": {
-   "address": "1, rue Frederic Joliot Curie 93430 VILLETANEUSE",
-   "count": 1,
-   "details": "29 m², seul/couple",
-   "kind": "T2 Couple · 29 m², seul/couple",
-   "price": "575 €",
-   "region": "Crous Créteil",
-   "residence": "Ilot des poiriers",
-   "source": "Crous",
-   "title": "T2 Couple — Ilot des poiriers",
-   "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/802",
-   "year": "2026/2027"
-  },
   "crous:862": {
    "address": "17 Rue Lucien Chapelain 93140 BONDY",
    "count": 1,
@@ -233,20 +233,7 @@
    "title": "Studio — IRD",
    "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/862",
    "year": "2026/2027"
-  },
-  "crous:889": {
-   "address": "17 Rue Lucien Chapelain 93140 BONDY",
-   "count": 1,
-   "details": "18 m², seul",
-   "kind": "Studio PMR · 18 m², seul",
-   "price": "468 €",
-   "region": "Crous Créteil",
-   "residence": "IRD",
-   "source": "Crous",
-   "title": "Studio PMR — IRD",
-   "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/889",
-   "year": "2026/2027"
   }
  },
- "updated": "2026-12-01 15:21:02"
+ "updated": "2026-12-01 15:31:04"
 }
