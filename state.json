@@ -65,6 +65,19 @@
    "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1046",
    "year": "2026/2027"
   },
+  "crous:2593": {
+   "address": "4D Boulevard de la Gare 94470 Boissy Saint Leger",
+   "count": 1,
+   "details": "17 m², seul",
+   "kind": "Studio A · 17 m², seul",
+   "price": "347 €",
+   "region": "Crous Créteil",
+   "residence": "Boissy Saint Leger",
+   "source": "Crous",
+   "title": "Studio A — Boissy Saint Leger",
+   "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2593",
+   "year": "2026/2027"
+  },
   "crous:2612": {
    "address": "38/42 rue du Chemin St Leger 93240 Stains",
    "count": 1,
@@ -92,5 +105,5 @@
    "year": "2026/2027"
   }
  },
- "updated": "2026-12-01 22:30:54"
+ "updated": "2026-12-01 22:40:43"
 }
