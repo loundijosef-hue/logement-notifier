@@ -78,19 +78,6 @@
    "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1564",
    "year": "2026/2027"
   },
-  "crous:2402": {
-   "address": "23 avenue de la Convention 93000 BOBIGNY",
-   "count": 1,
-   "details": "19 m², seul",
-   "kind": "Studio · 19 m², seul",
-   "price": "406–530 €",
-   "region": "Crous Créteil",
-   "residence": "Campus",
-   "source": "Crous",
-   "title": "Studio — Campus",
-   "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2402",
-   "year": "2026/2027"
-  },
   "crous:2612": {
    "address": "38/42 rue du Chemin St Leger 93240 Stains",
    "count": 1,
@@ -131,5 +118,5 @@
    "year": "2026/2027"
   }
  },
- "updated": "2026-12-01 18:20:43"
+ "updated": "2026-12-01 18:30:59"
 }
