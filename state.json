@@ -78,19 +78,6 @@
    "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1046",
    "year": "2026/2027"
   },
-  "crous:1418": {
-   "address": "12 rue Eugene Pottier 93200 Saint-Denis",
-   "count": 1,
-   "details": "15 m², seul",
-   "kind": "Studio · 15 m², seul",
-   "price": "401 €",
-   "region": "Crous Créteil",
-   "residence": "Saint Denis - Eugene Pottier",
-   "source": "Crous",
-   "title": "Studio — Saint Denis - Eugene Pottier",
-   "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1418",
-   "year": "2026/2027"
-  },
   "crous:1564": {
    "address": "38/42 rue du Chemin St Leger 93240 Stains",
    "count": 1,
@@ -117,19 +104,6 @@
    "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2402",
    "year": "2026/2027"
   },
-  "crous:2419": {
-   "address": "23 avenue de la Convention 93000 BOBIGNY",
-   "count": 1,
-   "details": "22 m², seul",
-   "kind": "Studio G · 22 m², seul",
-   "price": "453–684 €",
-   "region": "Crous Créteil",
-   "residence": "Campus",
-   "source": "Crous",
-   "title": "Studio G — Campus",
-   "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2419",
-   "year": "2026/2027"
-  },
   "crous:2439": {
    "address": "23 avenue de la Convention 93000 BOBIGNY",
    "count": 1,
@@ -143,19 +117,6 @@
    "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2439",
    "year": "2026/2027"
   },
-  "crous:2468": {
-   "address": "23 avenue de la Convention 93000 BOBIGNY",
-   "count": 1,
-   "details": "35 m², seul",
-   "kind": "T2 Couple · 35 m², seul",
-   "price": "780–792 €",
-   "region": "Crous Créteil",
-   "residence": "Campus",
-   "source": "Crous",
-   "title": "T2 Couple — Campus",
-   "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2468",
-   "year": "2026/2027"
-  },
   "crous:2612": {
    "address": "38/42 rue du Chemin St Leger 93240 Stains",
    "count": 1,
@@ -167,32 +128,6 @@
    "source": "Crous",
    "title": "T3 — Stains",
    "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/2612",
-   "year": "2026/2027"
-  },
-  "crous:647": {
-   "address": "6, Avenue de la Republique 93800 EPINAY SUR SEINE",
-   "count": 1,
-   "details": "18 m², seul",
-   "kind": "T1 · 18 m², seul",
-   "price": "445 €",
-   "region": "Crous Créteil",
-   "residence": "Epinay Sur Seine",
-   "source": "Crous",
-   "title": "T1 — Epinay Sur Seine",
-   "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/647",
-   "year": "2026/2027"
-  },
-  "crous:697": {
-   "address": "79 Rue Edouard Renard 93000 BOBIGNY",
-   "count": 1,
-   "details": "16 m², seul",
-   "kind": "Studio · 16 m², seul",
-   "price": "382–504 €",
-   "region": "Crous Créteil",
-   "residence": "Frida Kahlo",
-   "source": "Crous",
-   "title": "Studio — Frida Kahlo",
-   "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/697",
    "year": "2026/2027"
   },
   "crous:786": {
@@ -220,7 +155,20 @@
    "title": "Studio — IRD",
    "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/862",
    "year": "2026/2027"
+  },
+  "crous:889": {
+   "address": "17 Rue Lucien Chapelain 93140 BONDY",
+   "count": 1,
+   "details": "18 m², seul",
+   "kind": "Studio PMR · 18 m², seul",
+   "price": "468 €",
+   "region": "Crous Créteil",
+   "residence": "IRD",
+   "source": "Crous",
+   "title": "Studio PMR — IRD",
+   "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/889",
+   "year": "2026/2027"
   }
  },
- "updated": "2026-12-01 16:01:13"
+ "updated": "2026-12-01 16:20:45"
 }
