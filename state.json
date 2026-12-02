@@ -13,6 +13,19 @@
    "url": "https://www.arpej.fr/fr/residence/porte-ditalie-residence-etudiante-le-kremlin-bicetre/",
    "warning": null
   },
+  "arpej:48643": {
+   "address": "43, avenue du Roule 92200 Neuilly-sur-Seine",
+   "count": 1,
+   "details": "1 chambre(s) dispo",
+   "kind": "1 chambre(s) dispo",
+   "price": "dès 521 €",
+   "region": "ARPEJ Neuilly-sur-Seine",
+   "residence": "Résidence Neuilly-Roule",
+   "source": "ARPEJ",
+   "title": "Résidence Neuilly-Roule",
+   "url": "https://www.arpej.fr/fr/residence/neuilly-roule-residence-etudiante-neuilly-sur-seine/",
+   "warning": null
+  },
   "arpej:48683": {
    "address": "34-36, avenue de la division Leclerc 94230 Cachan",
    "count": 1,
@@ -79,5 +92,5 @@
    "warning": null
   }
  },
- "updated": "2026-12-02 14:50:42"
+ "updated": "2026-12-02 15:01:15"
 }
