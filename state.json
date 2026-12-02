@@ -78,19 +78,6 @@
    "url": "https://www.arpej.fr/fr/residence/frida-kahlo-residence-etudiante-montreuil/",
    "warning": null
   },
-  "arpej:48922": {
-   "address": "80, avenue de la République 93300 Aubervilliers",
-   "count": 2,
-   "details": "2 chambre(s) dispo",
-   "kind": "2 chambre(s) dispo",
-   "price": "dès 700 €",
-   "region": "ARPEJ Aubervilliers",
-   "residence": "Résidence Carmen Caron (partie Pour Etudiants)",
-   "source": "ARPEJ",
-   "title": "Résidence Carmen Caron (partie Pour Etudiants)",
-   "url": "https://www.arpej.fr/fr/residence/carmen-caron-residence-etudiante-aubervilliers/",
-   "warning": null
-  },
   "arpej:55500": {
    "address": "9 avenue Lénine  93380 Pierrefitte-sur-Seine",
    "count": 1,
@@ -105,5 +92,5 @@
    "warning": null
   }
  },
- "updated": "2026-12-02 18:40:54"
+ "updated": "2026-12-02 18:50:42"
 }
