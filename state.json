@@ -77,7 +77,33 @@
    "title": "Résidence Julie Potier",
    "url": "https://www.arpej.fr/fr/residence/pierrefitte-sur-seine/",
    "warning": null
+  },
+  "crous:1046": {
+   "address": "1/9 rue Anita CONTI Ex : 62/78 rue Camille Desmoulins 94230 Cachan",
+   "count": 1,
+   "details": "13 m², colocation",
+   "kind": "T3 · 13 m², colocation",
+   "price": "399–413 €",
+   "region": "Crous Créteil",
+   "residence": "Cachan",
+   "source": "Crous",
+   "title": "T3 — Cachan",
+   "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/1046",
+   "year": "2026/2027"
+  },
+  "crous:862": {
+   "address": "17 Rue Lucien Chapelain 93140 BONDY",
+   "count": 1,
+   "details": "18 m², seul",
+   "kind": "Studio · 18 m², seul",
+   "price": "468 €",
+   "region": "Crous Créteil",
+   "residence": "IRD",
+   "source": "Crous",
+   "title": "Studio — IRD",
+   "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/862",
+   "year": "2026/2027"
   }
  },
- "updated": "2026-12-02 12:50:43"
+ "updated": "2026-12-02 13:01:14"
 }
