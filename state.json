@@ -1,5 +1,18 @@
 {
  "seen": {
+  "arpej:48340": {
+   "address": "21-23, rue Pasteur 94270 Le Kremlin-Bicêtre",
+   "count": 1,
+   "details": "1 chambre(s) dispo",
+   "kind": "1 chambre(s) dispo",
+   "price": "dès 597 €",
+   "region": "ARPEJ Le Kremlin-Bicêtre",
+   "residence": "Résidence Porte D'Italie",
+   "source": "ARPEJ",
+   "title": "Résidence Porte D'Italie",
+   "url": "https://www.arpej.fr/fr/residence/porte-ditalie-residence-etudiante-le-kremlin-bicetre/",
+   "warning": null
+  },
   "arpej:48683": {
    "address": "34-36, avenue de la division Leclerc 94230 Cachan",
    "count": 1,
@@ -66,5 +79,5 @@
    "warning": null
   }
  },
- "updated": "2026-12-02 14:10:44"
+ "updated": "2026-12-02 14:20:46"
 }
