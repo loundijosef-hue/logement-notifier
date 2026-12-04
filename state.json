@@ -78,6 +78,19 @@
    "url": "https://www.arpej.fr/fr/residence/carmen-caron-residence-etudiante-aubervilliers/",
    "warning": null
   },
+  "arpej:53194": {
+   "address": "63 avenue de Stalingrad  93200 Saint-Denis",
+   "count": 2,
+   "details": "2 chambre(s) dispo",
+   "kind": "2 chambre(s) dispo",
+   "price": "dès 439 €",
+   "region": "ARPEJ Saint-Denis",
+   "residence": "Résidence Pierre Vidal-Naquet",
+   "source": "ARPEJ",
+   "title": "Résidence Pierre Vidal-Naquet",
+   "url": "https://www.arpej.fr/fr/residence/etudiante-pierre-vidal-naquet-saint-denis/",
+   "warning": null
+  },
   "arpej:55486": {
    "address": "50 Rue Rouget de Lisle,  92150 SURESNES",
    "count": 2,
@@ -105,5 +118,5 @@
    "warning": null
   }
  },
- "updated": "2026-12-04 08:20:44"
+ "updated": "2026-12-04 08:31:02"
 }
