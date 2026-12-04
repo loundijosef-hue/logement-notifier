@@ -78,6 +78,19 @@
    "url": "https://www.arpej.fr/fr/residence/carmen-caron-residence-etudiante-aubervilliers/",
    "warning": null
   },
+  "arpej:55486": {
+   "address": "50 Rue Rouget de Lisle,  92150 SURESNES",
+   "count": 2,
+   "details": "2 chambre(s) dispo, T1",
+   "kind": "2 chambre(s) dispo · T1",
+   "price": "dès 560 €",
+   "region": "ARPEJ SURESNES",
+   "residence": "Résidence Charles Frederick Worth",
+   "source": "ARPEJ",
+   "title": "Résidence Charles Frederick Worth",
+   "url": "https://www.arpej.fr/fr/residence/residence-etudiante-suresnes/",
+   "warning": null
+  },
   "arpej:55500": {
    "address": "9 avenue Lénine  93380 Pierrefitte-sur-Seine",
    "count": 1,
@@ -92,5 +105,5 @@
    "warning": null
   }
  },
- "updated": "2026-12-04 07:25:10"
+ "updated": "2026-12-04 07:31:01"
 }
