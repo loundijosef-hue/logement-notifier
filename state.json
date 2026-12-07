@@ -77,7 +77,20 @@
    "title": "Résidence Frida Kahlo",
    "url": "https://www.arpej.fr/fr/residence/frida-kahlo-residence-etudiante-montreuil/",
    "warning": null
+  },
+  "arpej:53194": {
+   "address": "63 avenue de Stalingrad  93200 Saint-Denis",
+   "count": 1,
+   "details": "1 chambre(s) dispo",
+   "kind": "1 chambre(s) dispo",
+   "price": "dès 439 €",
+   "region": "ARPEJ Saint-Denis",
+   "residence": "Résidence Pierre Vidal-Naquet",
+   "source": "ARPEJ",
+   "title": "Résidence Pierre Vidal-Naquet",
+   "url": "https://www.arpej.fr/fr/residence/etudiante-pierre-vidal-naquet-saint-denis/",
+   "warning": null
   }
  },
- "updated": "2026-12-07 15:50:46"
+ "updated": "2026-12-07 16:01:19"
 }
