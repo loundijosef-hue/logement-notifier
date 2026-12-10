@@ -39,19 +39,6 @@
    "url": "https://www.arpej.fr/fr/residence/alpha-residence-etudiante-aubervilliers/",
    "warning": null
   },
-  "arpej:48922": {
-   "address": "80, avenue de la République 93300 Aubervilliers",
-   "count": 2,
-   "details": "2 chambre(s) dispo",
-   "kind": "2 chambre(s) dispo",
-   "price": "dès 700 €",
-   "region": "ARPEJ Aubervilliers",
-   "residence": "Résidence Carmen Caron (partie Pour Etudiants)",
-   "source": "ARPEJ",
-   "title": "Résidence Carmen Caron (partie Pour Etudiants)",
-   "url": "https://www.arpej.fr/fr/residence/carmen-caron-residence-etudiante-aubervilliers/",
-   "warning": null
-  },
   "arpej:54165": {
    "address": "12 rue Pasteur 92150 Suresnes",
    "count": 1,
@@ -66,5 +53,5 @@
    "warning": null
   }
  },
- "updated": "2026-12-10 15:20:54"
+ "updated": "2026-12-10 15:31:06"
 }
