@@ -51,7 +51,20 @@
    "title": "Résidence Carmen Caron (partie Pour Etudiants)",
    "url": "https://www.arpej.fr/fr/residence/carmen-caron-residence-etudiante-aubervilliers/",
    "warning": null
+  },
+  "crous:712": {
+   "address": "8 allée de l'Université 92000 Nanterre",
+   "count": 1,
+   "details": "11 m², seul",
+   "kind": "Chambre Confort 1 · 11 m², seul",
+   "price": "266 €",
+   "region": "Crous Versailles",
+   "residence": "Nanterre",
+   "source": "Crous",
+   "title": "Chambre Confort 1 — Nanterre",
+   "url": "https://trouverunlogement.lescrous.fr/tools/48/accommodations/712",
+   "year": "2026/2027"
   }
  },
- "updated": "2026-12-14 14:31:10"
+ "updated": "2026-12-14 14:40:50"
 }
