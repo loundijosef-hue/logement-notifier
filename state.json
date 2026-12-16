@@ -1,18 +1,5 @@
 {
  "seen": {
-  "arpej:48350": {
-   "address": "4, avenue Michel Debré 93360 Neuilly-Plaisance",
-   "count": 1,
-   "details": "1 chambre(s) dispo",
-   "kind": "1 chambre(s) dispo",
-   "price": "dès 531 €",
-   "region": "ARPEJ Neuilly-Plaisance",
-   "residence": "Résidence André Devambez",
-   "source": "ARPEJ",
-   "title": "Résidence André Devambez",
-   "url": "https://www.arpej.fr/fr/residence/andre-devambez-residence-etudiante-neuilly-plaisance/",
-   "warning": null
-  },
   "arpej:48922": {
    "address": "80, avenue de la République 93300 Aubervilliers",
    "count": 3,
@@ -27,5 +14,5 @@
    "warning": null
   }
  },
- "updated": "2026-12-16 14:10:57"
+ "updated": "2026-12-16 14:20:48"
 }
