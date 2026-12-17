@@ -1,4 +1,18 @@
 {
- "seen": {},
- "updated": "2026-12-17 07:50:46"
+ "seen": {
+  "arpej:48778": {
+   "address": "18, rue du Pilier 93300 Aubervilliers",
+   "count": 2,
+   "details": "2 chambre(s) dispo",
+   "kind": "2 chambre(s) dispo",
+   "price": "dès 438 €",
+   "region": "ARPEJ Aubervilliers",
+   "residence": "Résidence Oméga",
+   "source": "ARPEJ",
+   "title": "Résidence Oméga",
+   "url": "https://www.arpej.fr/fr/residence/omega-residence-etudiante-aubervilliers/",
+   "warning": null
+  }
+ },
+ "updated": "2026-12-17 08:01:29"
 }
