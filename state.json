@@ -1,18 +1,4 @@
 {
- "seen": {
-  "arpej:48608": {
-   "address": "15, rue du Séminaire de Conflans 94220 Charenton-le-Pont",
-   "count": 1,
-   "details": "1 chambre(s) dispo",
-   "kind": "1 chambre(s) dispo",
-   "price": "dès 600 €",
-   "region": "ARPEJ Charenton-le-Pont",
-   "residence": "Résidence Du Parc",
-   "source": "ARPEJ",
-   "title": "Résidence Du Parc",
-   "url": "https://www.arpej.fr/fr/residence/du-parc-residence-etudiante-charenton-le-pont/",
-   "warning": null
-  }
- },
- "updated": "2026-12-22 09:41:11"
+ "seen": {},
+ "updated": "2026-12-22 09:51:11"
 }
