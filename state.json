@@ -1,5 +1,18 @@
 {
  "seen": {
+  "arpej:50223": {
+   "address": "43 Avenue Faidherbe 93100 Montreuil",
+   "count": 2,
+   "details": "2 chambre(s) dispo",
+   "kind": "2 chambre(s) dispo",
+   "price": "dès 529 €",
+   "region": "ARPEJ Montreuil",
+   "residence": "Résidence Georges Méliès",
+   "source": "ARPEJ",
+   "title": "Résidence Georges Méliès",
+   "url": "https://www.arpej.fr/fr/residence/residence-etudiante-georges-melies-montreuil/",
+   "warning": null
+  },
   "arpej:55500": {
    "address": "9 avenue Lénine  93380 Pierrefitte-sur-Seine",
    "count": 1,
@@ -14,5 +27,5 @@
    "warning": null
   }
  },
- "updated": "2026-12-29 17:01:23"
+ "updated": "2026-12-29 17:10:55"
 }
